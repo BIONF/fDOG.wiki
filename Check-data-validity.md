@@ -1,4 +1,4 @@
-Normally all data come together with *fDOG* and data resulted from `fdog.addTaxon` or `fdog.addTaxa` are ready to use. However, if you manually add taxa into fDOG, you should check for their validity by running this command:
+Normally all data come together with *fDOG* and data resulted from `fdog.addTaxon` or `fdog.addTaxa` are ready to use. However, if you manually add taxa into *fDOG*, you should check for their validity by running this command:
 
 ```
 fdog.checkData [-g GENOMEDIR] [-b BLASTDIR] [-w WEIGHTDIR] [--replace] [--delete] [--concat]
