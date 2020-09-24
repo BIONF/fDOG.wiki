@@ -1,4 +1,4 @@
-To merge several _fDOG _outputs into a single output, you can use this command
+To merge several _fDOG_ outputs into a single output, you can use this command
 ```
 fdog.mergeOutput -i /path/to/fdog/outputs/ -o OUTNAME
 ```
