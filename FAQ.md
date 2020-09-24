@@ -4,7 +4,7 @@
 
 ## How to debug the installation
 
-For debugging the installation, please create a log file by running the setup as e.g. `bin/setup.sh | tee log.txt` for Linux/MacOS or `setup_fDOG | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.
+For debugging the installation, please create a log file by running the setup as e.g. `fdog.setup | tee log.txt` for Linux/MacOS or `fDOG.setup --conda | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.
 
 ## More
 
