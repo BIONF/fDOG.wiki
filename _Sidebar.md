@@ -6,16 +6,16 @@
 
 **[[Use standalone version]]**
 
-**[[Use the central HaMSt oneSeq]]**
+**[[Use the central fDOG]]**
 
-**[[Add new taxa to HaMStR]]**
+**[[Add new taxa to fDOG]]**
 
 **[[Check data validity]]**
 
 **[[Merge outputs]]**
 
 # Others
-**[[How h1s works]]**
+**[[How fDOG works]]**
 
 **[[Use-cases]]**
 

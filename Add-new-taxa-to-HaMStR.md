@@ -1,18 +1,18 @@
-To add a new taxon to _HaMStR-oneSeq_, you need to follow its naming schema ([Species acronym]@[NCBI ID]@[Proteome version]) and place the necessary files in the correct folders:
+To add a new taxon to _fDOG_, you need to follow its naming schema ([Species acronym]@[NCBI ID]@[Proteome version]) and place the necessary files in the correct folders:
 
 * genome_dir (Contains sub-directories for proteome fasta files for each species)
 * blast_dir (Contains sub-directories for BLAST databases made with makeblastdb out of your proteomes)
 * weight_dir (Contains feature annotation files for each proteome)
 
-We simplify this process by providing 2 functions `addTaxon1s` and `addTaxa1s`.
+We simplify this process by providing 2 functions `fdog.addTaxon` and `fdog.addTaxa`.
 
 *Note: before using, please read [the More section](#more).*
 
 # Adding a single taxon
 
-For this, you can use the `addTaxon1s` function: 
+For this, you can use the `fdog.addTaxon` function:
 ```
-addTaxon1s -f your_genome.fa -i tax_id -c [-o /output/directory] [-n abbr_tax_name]
+fdog.addTaxon -f your_genome.fa -i tax_id -c [-o /output/directory] [-n abbr_tax_name]
 ```
 
 If the abbr. taxon name is not given using the option `-n abbt_tax_name`, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
@@ -41,10 +41,10 @@ NRRLLITTQPTATDSNYKTPIYINAPNGELYFANQDETSVSSVVFKRVIGATAANAPYVASDSWTKKIRKWNTYNHEVSK
 
 # Adding a list of taxa
 
-In most of the cases, you would need to add more than one taxon into HaMStR. For this purpose, the `addTaxaHamstr` function can be used:
+In most of the cases, you would need to add more than one taxon into fDOG. For this purpose, the `fdog.addTaxa` function can be used:
 
 ```
-addTaxaHamstr -i /path/to/taxa/fasta -m mapping_file -c [-o /output/directory]
+fdog.addTaxa -i /path/to/taxa/fasta -m mapping_file -c [-o /output/directory]
 ```
 
 `/path/to/taxa/fasta` is a folder where the FASTA files of all new taxa can be found. `mapping_file` is a tab-delimited text file, where you provide the taxonomy IDs that stick with the FASTA files:
@@ -59,12 +59,12 @@ filename2.fasta	4932	my_fungi
 
 The header line (started with #) is a Must. The values of the last 2 columns (abbr. taxon name and genome version) are, however, optional. If you want to specify a new version for a genome, you need to define also the abbr. taxon name, so that the genome version is always at the 4th column in the mapping file.
 
-If the abbr. taxon name is not given, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*). 
+If the abbr. taxon name is not given, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
 
 The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/output/directory/genome_dir**, it will give an error message and it need to be solved before continuing.
 
 ```
-These taxa are probably already present in /Users/vinh/bionf/HaMStR/genome_dir:
+These taxa are probably already present in /Users/vinh/bionf/fDOG/genome_dir:
 	filename.faa	HUMAN@9606@3
 	filename1.fa	UNK12345678@12345678@1
 Please remove them from the mapping file or use different Name/ID/Version!
@@ -76,9 +76,9 @@ These functions requires *makeblastdb* for creating Blast DB for input gene sets
 
 For more info about the 2 python functions, please read their help menu:
 ```
-addTaxon1s -h
+fdog.addTaxon -h
 ```
 or
 ```
-addTaxa1s -h
+fdog.addTaxa -h
 ```

@@ -1,9 +1,9 @@
-Normally all data come together with *HaMStR-oneSeq* and data resulted from `addTaxon1s` or `addTaxa1s` are ready to use. However, if you manually add taxa into HaMStR, you should check for their validity by running this command:
+Normally all data come together with *fDOG* and data resulted from `fdog.addTaxon` or `fdog.addTaxa` are ready to use. However, if you manually add taxa into fDOG, you should check for their validity by running this command:
 
 ```
-checkData1s [-g GENOMEDIR] [-b BLASTDIR] [-w WEIGHTDIR] [--replace] [--delete] [--concat]
+fdog.checkData [-g GENOMEDIR] [-b BLASTDIR] [-w WEIGHTDIR] [--replace] [--delete] [--concat]
 ```
-`GENOMEDIR`, `BLASTDIR` and `WEIGHTDIR` are only needed if they are not placed in the same directory of the installed *HaMStR-oneSeq*.
+`GENOMEDIR`, `BLASTDIR` and `WEIGHTDIR` are only needed if they are not placed in the same directory of the installed *fDog*.
 
 This script will check for:
 * valid folder name (must not contain PIPE, space or some other special characters)

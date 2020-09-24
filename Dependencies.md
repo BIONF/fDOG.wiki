@@ -1,5 +1,5 @@
 # Install dependencies
-_h1s_ has some dependencies, that either will be automatically installed via the setup script, or must be installed by your system admin if you don't have the root privileges. In the following you will find the full list of _h1s_ dependencies for Ubuntu system as well as the alternatives for MacOS. In Ubuntu, you can install those system and bioinformatics tools/libraries using `apt-get` tool
+_fdog_ has some dependencies, that either will be automatically installed via the setup script, or must be installed by your system admin if you don't have the root privileges. In the following you will find the full list of _fdog_ dependencies for Ubuntu system as well as the alternatives for MacOS. In Ubuntu, you can install those system and bioinformatics tools/libraries using `apt-get` tool
 ```
 sudo apt-get update -y
 sudo apt-get install tool_name -y
@@ -16,9 +16,9 @@ curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 sudo cpanm perl_module_name
 ```
 
-If you do not have root privileges, ask your admin to install these dependencies using the `setup1s --lib` function.
+If you do not have root privileges, ask your admin to install these dependencies using the `fdog.setup --lib` function.
 
-_**Note: After having all these dependencies installed, you still need to run the setup function `setup1s` to configure _h1s_!!!**_
+_**Note: After having all these dependencies installed, you still need to run the setup function `fdog.setup` to configure _fdog_!!!**_
 
 # Dependency list
 ### System tools/libraries
