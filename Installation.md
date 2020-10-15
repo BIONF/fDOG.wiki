@@ -42,7 +42,7 @@ fdog.setup -o /output/path/for/fdog/data --conda
 
 [Pre-calculated data set](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files#data-structure) of *fdog* will be saved in `/output/path/for/fdog/data`. The path to this directory will be stored within installed *fdog* package and is required for many _fdog_ functions.
 
-After the setup run successfully, you can start using *fdog*. You will get warning if any of the dependencies are not ready to use, please solve those issues and rerun `fdog.setup`.
+After the setup run successfully, you can start using *fdog*. You will get a warning if any of the dependencies are not ready to use, please solve those issues and rerun `fdog.setup`.
 
 *For debugging the setup, please create a log file by running the setup as e.g. `fdog.setup | tee log.txt` for Linux/MacOS or `fdog.setup --conda | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.*
 
