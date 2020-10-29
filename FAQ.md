@@ -15,7 +15,7 @@ For the core compilation step, *fDOG* will traverses a taxonomy tree to find and
 
 For other steps, such as ortholog search or FAS score calculation, *fDOG* does not need the real NCBI taxonomy of the search taxa, as long as the user searches for orthologs in all the the species located in the `genome_dir` folder without limiting the search on any taxonomy rank.
 
-Therefore, if you want to use *fDOG* for seaching orthologs in non-ncbi species, you can do that by putting all of your **search taxa** (doesn't matter if they have or have not a valid NCBI taxonomy ID) in the `genome_dir` folder, and keep only **core taxa** that have NCBI IDs in the `blast_dir` folder. 
+Therefore, if you want to use *fDOG* for seaching orthologs in non-ncbi species, you can do that by putting all of your **search taxa** (doesn't matter if they have or dont' have a valid NCBI taxonomy ID) in the `genome_dir` folder, and keep only **core taxa** that have NCBI IDs in the `blast_dir` folder. 
 
 ## More
 
