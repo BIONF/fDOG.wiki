@@ -9,7 +9,7 @@ For debugging the installation, please create a log file by running the setup as
 
 ## Can fDOG work with non NCBI taxa
 
-NCBI taxonomy ID is one of the important information for *fDOG*, but it is not strictly required for all of [its steps](https://github.com/BIONF/fDOG/wiki/How-fDOG-works). 
+NCBI taxonomy ID is one of the important information for *fDOG*, but it is not strictly required for all of [fDOG's steps](https://github.com/BIONF/fDOG/wiki/How-fDOG-works). 
 
 For the core compilation step, *fDOG* will traverses a taxonomy tree to find and add new members to the core groups. This taxonomy tree is generated based on the NCBI taxonomy IDs of the species that are considered for the core compilation. These core taxa are the one that can be found in the `blast_dir` folder in the fDOG data directory. 
 
