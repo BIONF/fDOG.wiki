@@ -23,3 +23,5 @@ You already have the core ortholog group for your seed protein, you can directly
 fdog.run --seqFile infile.fa --seqName test --refspec HUMAN@9606@3 --reuseCore
 ```
 In this case, _fDOG_ will find the corresponding core ortholog group in the `core_orthologs` folder (can be defined by the option `--hmmpath`) that is named **test** (specified by the option  `--seqName`). Therefore, if you encounter any problem of not finding the core group, please check if the directory `core_orthologs/test/` exists and if its contain is as expected (i.e. it must contain a `test.fa` file where all core sequences can be found, as well as its profile HMM in `hmm_dir/test.hmm` file).
+
+*NOTE: If you don't have the seed file `infile.fa`, you can use directly the fasta file `core_orthologs/test/test.fa` for the `--seqFile` option. Or, you can manually create a `pseudo.fa` file and use it as your seed file ^_^*
