@@ -18,6 +18,18 @@ _**NOTE**: you can rename **genome_dir**, **blast_dir** and **weight_dir** to an
 
 _**NOTE 2**: we recommend you should [check your own data for their validity](https://github.com/BIONF/fDOG/wiki/Check-data-validity) before running fDOG._
 
+During the process of fDOG, an additional folder **core_orthologs** will be created to store the core ortholog groups. By default, this directory will be created inside the data folder, which also includes the above **genome_dir**, **blast_dir** and **weight_dir**. All these 4 folders can be manually specified using the corresponding command parameters `--hmmpath`, `--searchpath`, `--blastpath`, `--weightpath`, or obtained from a yaml file with the option `--pathFile`. An example of this **pathConfig.yml** file will look like:
+```
+hmmpath: /home/yourname/oneseq_data/core_orthologs
+searchpath: /home/yourname/oneseq_data/genome_dir
+blastpath: /home/yourname/oneseq_data/blast_dir
+weightpath: /home/yourname/oneseq_data/weight_dir
+```
+In case all of those folders are located in the same directory, you only need to put a single line to the pathConfig.yml file:
+```
+dataPath: /home/yourname/oneseq_data
+```
+
 # Input file
 
 Input (or *seed* sequence) for *fDOG* is a single FASTA file. For example:
