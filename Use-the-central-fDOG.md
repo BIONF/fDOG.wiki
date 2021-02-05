@@ -15,11 +15,11 @@ We prepare also the ready-to-use data for *some* taxa. Please make use of them b
 # Usage
 The usage of the central version of *fDOG* is not much different than the standalone version, you just **need** to specify these options to your own directories:
 
-- `-hmmpath=/path/to/your/core_orthologs`
-- `-searchpath=/path/to/your/genome_dir`
-- `-blastpath=/path/to/your/blast_dir`
-- `-weightpath=/path/to/your/weight_dir`
-- `-outpath=/path/to/your/output_directory`
+- `--hmmpath /path/to/your/core_orthologs`
+- `--searchpath /path/to/your/genome_dir`
+- `--blastpath /path/to/your/blast_dir`
+- `--weightpath /path/to/your/weight_dir`
+- `--outpath /path/to/your/output_directory`
 
 Otherwise, *fDOG* will use the default directories, which are defined by the `pathconfig.txt` file in the installed `fdog/bin/` folder.
 
