@@ -1,4 +1,4 @@
-*(Currently only available for internal user!)*
+*(for internal use only!)*
 
 # Prerequisite
 We provide a central installation of _fDOG_ that you can directly use with your data. To use this, you must however have all the dependencies ready on your computer. You can install these libraries/tools using the command
