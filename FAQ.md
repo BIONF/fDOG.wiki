@@ -25,7 +25,7 @@ Therefore, if you want to use *fDOG* for seaching orthologs in non-ncbi species,
 ### Problems with Perl
 *(This is only the solution for Conda)*
 
-The Perl dependencies is installed to `/home` directory
+The Perl dependencies are installed to `/home` directory
 ```
 Installing dependencies...
 
@@ -40,7 +40,7 @@ To turn off this warning, you have to do one of the following:
 Successfully reinstalled Array-Utils-0.5
 ```
 
-and then it cannot be loaded within the same conda environment using for installing them 
+and then they cannot be loaded within the same conda environment using for installing them 
 
 ```
 Perl modules
