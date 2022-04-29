@@ -59,7 +59,7 @@ Then run this setup again to try one more time!
 ```
 
 If it is the case, you could follow these steps (thanks Rubén - @Yruegas):
-  1. Remove the sections that contain `.local` in the line `export PATH=...` variable in your **~/.bashrc** (or **~/.bash_profile**)
+  1. Remove the sections that contain `.local` in the line `export PATH=...` in your **~/.bashrc** (or **~/.bash_profile**)
   2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**. *Please be aware that some programs in those folders need to be reinstalled in the intended environment)
   3. Remove (should back them up before removing) the folder **~/perl5**
   4. Create a conda environment with perl and python `conda create -n fdog python=3.9 perl-env`
