@@ -25,6 +25,48 @@ Therefore, if you want to use *fDOG* for seaching orthologs in non-ncbi species,
 ### Problems with Perl
 *(This is only the solution for Conda)*
 
+The Perl dependencies is installed to `/home` directory
+```
+Installing dependencies...
+
+Can't write to /usr/local/share/perl/5.30.0 and /usr/local/bin: Installing modules to /home/ruben/perl5
+To turn off this warning, you have to do one of the following:
+  - run me as a root or with --sudo option (to install to /usr/local/share/perl/5.30.0 and /usr/local/bin)
+  - Configure local::lib in your existing shell to set PERL_MM_OPT etc.
+  - Install local::lib by running the following commands
+
+        cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+
+Successfully reinstalled Array-Utils-0.5
+```
+
+and then it cannot be loaded within the same conda environment using for installing them 
+
+```
+Perl modules
+	Array::Utils could not be installed
+	DBI could not be installed
+	File::Which could not be installed
+	Parallel::ForkManager could not be installed
+	Statistics::R could not be installed
+	Bio::SearchIO::blastxml could not be installed
+done!
+Environment paths
+done!
+Some tools/libraries counld not installed correctly or paths were not added into ~/.bashrc.
+Please manually install the missing dependencies using using fdog.setup with --lib option (ask your admin if you don't have root privileges).
+Then run this setup again to try one more time!
+```
+
+If it is the case, you could follow these steps:
+  1. Remove the sections that contain `.local` in your **~/.bashrc** (or **~/.bash_profile**)
+  2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**
+  3. Remove (should back them up before removing) the folder **~/perl5**
+  4. Create a conda environment with perl and python `conda create -n fdog python=3.9 perl-env`
+  5. Go to that environment and install cpanm `conda install -c bioconda perl-app-cpanminus`
+  6. Reinstall and do setup fDOG (and FAS if needed)
+  7. If perl module DBI cannot be installed because of the missing `gcc`, you can install it using `conda install -c conda-forge gcc`
+
 *__These issues are temporary. We will soon remove perl dependencies from fDOG!__*
 
 ### Problems with Python
