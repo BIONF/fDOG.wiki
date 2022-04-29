@@ -60,14 +60,12 @@ Then run this setup again to try one more time!
 
 If it is the case, you could follow these steps (thanks Rubén - @Yruegas):
   1. Remove the sections that contain `.local` in your **~/.bashrc** (or **~/.bash_profile**)
-  2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**
+  2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**. *Please be aware that some programs in those folders need to be reinstalled in the intended environment)
   3. Remove (should back them up before removing) the folder **~/perl5**
   4. Create a conda environment with perl and python `conda create -n fdog python=3.9 perl-env`
   5. Go to that environment and install cpanm `conda install -c bioconda perl-app-cpanminus`
   6. Reinstall and do setup fDOG (and FAS if needed)
   7. If perl module DBI cannot be installed because of the missing `gcc`, you can install it using `conda install -c conda-forge gcc`
-
-
 
 *__These issues are temporary. We will soon remove perl dependencies from fDOG!__*
 
