@@ -58,7 +58,7 @@ Please manually install the missing dependencies using using fdog.setup with --l
 Then run this setup again to try one more time!
 ```
 
-If it is the case, you could follow these steps (thanks @Yruegas):
+If it is the case, you could follow these steps (thanks Rubén - @Yruegas):
   1. Remove the sections that contain `.local` in your **~/.bashrc** (or **~/.bash_profile**)
   2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**
   3. Remove (should back them up before removing) the folder **~/perl5**
