@@ -3,7 +3,7 @@
 * [Can fDOG work with non NCBI taxa](#can-fdog-work-with-non-ncbi-taxa)
 * [Troubleshooting](#Troubleshooting)
   * [Problem with Perl](#problems-with-perl)
-* [Problem with Python](#problems-with-python)
+  * [Problem with Python](#problems-with-python)
 * [More](#more)
 
 ## How to debug the installation?
