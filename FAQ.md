@@ -58,7 +58,7 @@ Please manually install the missing dependencies using using fdog.setup with --l
 Then run this setup again to try one more time!
 ```
 
-If it is the case, you could follow these steps:
+If it is the case, you could follow these steps (thanks @Yruegas):
   1. Remove the sections that contain `.local` in your **~/.bashrc** (or **~/.bash_profile**)
   2. Remove (should back them up before removing) the folder **~/.local/bin** and **~/.local/lib**
   3. Remove (should back them up before removing) the folder **~/perl5**
@@ -66,6 +66,8 @@ If it is the case, you could follow these steps:
   5. Go to that environment and install cpanm `conda install -c bioconda perl-app-cpanminus`
   6. Reinstall and do setup fDOG (and FAS if needed)
   7. If perl module DBI cannot be installed because of the missing `gcc`, you can install it using `conda install -c conda-forge gcc`
+
+
 
 *__These issues are temporary. We will soon remove perl dependencies from fDOG!__*
 
