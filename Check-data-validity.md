@@ -1,13 +1,13 @@
 Normally all data come together with *fDOG* and data resulted from `fdog.addTaxon` or `fdog.addTaxa` are ready to use. However, if you manually add taxa into *fDOG*, you should check for their validity by running this command:
 
 ```
-fdog.checkData [-g GENOMEDIR] [-b BLASTDIR] [-w WEIGHTDIR] [--replace] [--delete] [--concat]
+fdog.checkData [-h] [-s SEARCHTAXA_DIR] [-c CORETAXA_DIR] [-a ANNOTATION_DIR] [--replace] [--delete] [--concat] [--reblast]
 ```
-`GENOMEDIR`, `BLASTDIR` and `WEIGHTDIR` are only needed if they are not placed in the same directory of the installed *fDog*.
 
 This script will check for:
 * valid folder name (must not contain PIPE, space or some other special characters)
-* valid fasta file (no space/tab allowed, no special characters or numbers in the sequences, each sequence must be written in single line)
+* valid fasta file (no long fasta header, no space/tab allowed, no special characters or numbers in the sequences, each sequence must be written in single line)
+* compatibility between BLAST DBs and current version of BLAST tool
 * missing annotations (all taxa present in *genome_dir* and *blast_dir* must have annotations in *weight_dir*)
 * missing or duplicated NCBI taxonomy IDs
 
