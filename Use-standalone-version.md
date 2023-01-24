@@ -3,7 +3,7 @@
 _fDOG_ will run smoothly with the provided sample input file `infile.fa` if everything is set correctly.
 
 ```
-fdog.run --seqFile infile.fa --seqName test --refspec HUMAN@9606@3
+fdog.run --seqFile infile.fa --jobName test --refspec HUMAN@9606@3
 ```
 The output files with the prefix `test` will be saved at your current working directory.
 You can have an overview about the available options with the command
@@ -21,6 +21,7 @@ The output consist of these text files (*note: `test` is your defined -seqName p
 
 To run _fDOG_ with multiple seed sequences, one can use `fdogs.run` function:
 ```
-fdogs.run --input /seed/folder --jobName test --refspec HUMAN@9606@3
+fdogs.run --seqFolder /seed/folder --jobName test --refspec HUMAN@9606@3
 ```
-The only difference in the options of `fdogs.run` and `fdog.run` is instead of `--seqFile`, `fdogs.run` takes a folder that contains multiple seed proteins as input that specified with `--input`, and the output files will be named based on the job name that is defined by `--jobName`. Other options as well as the output files are the same as `fdog.run` function. 
+
+The only difference in the options of `fdogs.run` and `fdog.run` is instead of a single input sequence specified by `--seqFile`, `fdogs.run` takes a folder that contains multiple seed proteins as input that specified with `--seqFolder`, and the output files will be named based on the job name that is defined by `--jobName`. Other options as well as the output files are the same as `fdog.run` function. 
