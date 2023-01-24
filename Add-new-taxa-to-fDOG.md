@@ -1,8 +1,8 @@
 To add a new taxon to _fDOG_, you need to follow its naming schema ([Species acronym]@[NCBI ID]@[Proteome version]) and place the necessary files in the correct folders:
 
-* genome_dir (Contains sub-directories for proteome fasta files for each species)
-* blast_dir (Contains sub-directories for BLAST databases made with makeblastdb out of your proteomes)
-* weight_dir (Contains feature annotation files for each proteome)
+* searchTaxa_dir (Contains sub-directories for proteome fasta files for each species)
+* coreTaxa_dir (Contains sub-directories for BLAST databases made with makeblastdb out of your proteomes)
+* annotation_dir (Contains feature annotation files for each proteome)
 
 We simplify this process by providing 2 functions `fdog.addTaxon` and `fdog.addTaxa`.
 
@@ -17,7 +17,7 @@ fdog.addTaxon -f your_genome.fa -i tax_id -c [-o /output/directory] [-n abbr_tax
 
 If the abbr. taxon name is not given using the option `-n abbt_tax_name`, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
 
-The script will add a new folder named `abbr_tax_name@tax_id@1` and the corresponding content into **genome_dir** and **blast_dir** , as well as a annotation `abbr_tax_name@tax_id@1.json` file to **weight_dir**. These 3 folders will be saved in `/output/directory`. If not specified, new taxon will be added into the same directory of pre-calculated data.
+The script will add a new folder named `abbr_tax_name@tax_id@date` and the corresponding content into **searchTaxa_dir** and **coreTaxa_dir**, as well as a annotation `abbr_tax_name@tax_id@date.json` file to **annotation_dir**. These 3 folders will be saved in `/output/directory`. If not specified, new taxon will be added into the same directory of pre-calculated data.
 
 The header of new FASTA sequence, i.e. the sequence ID, will be the first word of the original FASTA sequence. Everything after the first whitespace will be removed. If the first word is duplicated between different sequences, an increasing index will be added to make sure that the sequence IDs of the new FASTA file are unique.
 
@@ -61,18 +61,11 @@ The header line (started with #) is a Must. The values of the last 2 columns (ab
 
 If the abbr. taxon name is not given, it will be automatically suggested from the NCBI taxon name of the corresponding ID (e.g. abbr. taxon name for *Homo sapiens* will be *HOMSA*). If the given ID is not existing in NCBI taxonomy database, the abbr. taxon name will be `UNK+taxid` (e.g. *UNK12345678*).
 
-The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/output/directory/genome_dir**, it will give an error message and it need to be solved before continuing.
-
-```
-These taxa are probably already present in /Users/vinh/bionf/fDOG/genome_dir:
-	filename.faa	HUMAN@9606@3
-	filename1.fa	UNK12345678@12345678@1
-Please remove them from the mapping file or use different Name/ID/Version!
-```
+The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/output/directory/searchTaxa_dir**, it will give an error message and it need to be solved before continuing.
 
 # More
 
-These functions requires *makeblastdb* for creating Blast DB for input gene sets. Please install that tool if it is missing.
+These functions requires *makeblastdb* for creating Blast DB for input gene sets. Please install **ncbi-blast+** if it is missing.
 
 For more info about the 2 python functions, please read their help menu:
 ```
