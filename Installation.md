@@ -4,7 +4,7 @@
 * [Update fdog](#update-fdog)
 * [Uninstall fdog](#uninstall-fdog)
 
-*fDOG* is distributed as a python package called *fdog*. It is compatible with [Python ≥ v3.7](https://www.python.org/downloads/).
+*fDOG* is distributed as a python package called *fdog*. It is compatible with [Python ≥ v3.9](https://www.python.org/downloads/).
 
 ## Install the fdog package
 You can install *fdog* using `pip`:
@@ -27,18 +27,12 @@ export PATH=$HOME/.local/bin:$PATH
 
 After installing *fdog*, you need to setup *fdog* to get its dependencies and pre-calculated data.
 
-**NOTE**: in case you haven't installed [greedyFAS](https://github.com/BIONF/FAS) before, it will be installed automatically within *fDOG* setup. However, you need to run [setupFAS](https://github.com/BIONF/FAS/wiki/setupFAS) after *fDOG* setup finished before actually using *fDOG*! 
+**NOTE**: in case you haven't installed [greedyFAS](https://github.com/BIONF/FAS), it will be installed automatically within *fDOG* setup. However, you need to run [setupFAS](https://github.com/BIONF/FAS/wiki/setupFAS) after *fDOG* setup finished before actually using *fDOG*! 
 
 You can setup fDOG by running this command
 ```
 fdog.setup -o /output/path/for/fdog/data
 ```
-or, in case you are using Anaconda
-```
-fdog.setup -o /output/path/for/fdog/data --conda
-```
-
-*You should have the sudo password ready, otherwise some missing dependencies cannot be installed. See [dependency list](#dependencies) for more info. If you do not have root privileges, ask your admin to install those dependencies using `fdog.setup --lib` command.*
 
 [Pre-calculated data set](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files#data-structure) of *fdog* will be saved in `/output/path/for/fdog/data`. The path to this directory will be stored within installed *fdog* package and is required for many _fdog_ functions.
 
@@ -46,7 +40,7 @@ After the setup run successfully, you can start using *fdog*. **Please make sure
 
 You will get a warning if any of the dependencies are not ready to use, please solve those issues and rerun `fdog.setup`.
 
-*For debugging the setup, please create a log file by running the setup as e.g. `fdog.setup | tee log.txt` for Linux/MacOS or `fdog.setup --conda | tee log.txt` for Anaconda and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.*
+*For debugging the setup, please create a log file by running the setup as e.g. `fdog.setup | tee log.txt` and send us that log file, so that we can trouble shoot the issues. Most of the problems can be solved by just re-running the setup.*
 
 ## Update fdog
 ```
