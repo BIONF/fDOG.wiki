@@ -32,7 +32,7 @@ For example:
 ```
 where **coreTaxa_dir**, **searchTaxa_dir**, **annotation_dir** are found in the current directory `./`. The core ortholog called *test* will be saved in the current directory under `core_orthologs/test/` folder. The final *fDOG* output will be saved within current directory.
 
-Another option to give paths to fDOG is using a path configuration file in YAML format. An example for a `path_config.yml` file:
+Another option to give paths to fDOG is using a path configuration file in YAML format. An example for a **path_config.yml** file:
 
 ``` 
 outpath: '/home/vinh/fdog/out/'
