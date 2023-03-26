@@ -17,6 +17,8 @@
 # Others
 **[[How fDOG works]]**
 
+**[[Options]]**
+
 **[[Use-cases]]**
 
 **[[Dependencies]]**
