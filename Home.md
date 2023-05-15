@@ -14,6 +14,6 @@ In this wiki, you will find how to
 * [Check the validity of your data](https://github.com/BIONF/fDOG/wiki/Check-data-validity) for running *fdog*
 * [Merge outputs](https://github.com/BIONF/fDOG/wiki/Merge-outputs) of several *fdog* run into one single output
 
-Besides, we provide also a quick-and-dirty explanation of [how fDOG works](https://github.com/BIONF/fDOG/wiki/How-fdog-works), a detailed information of the [input and output files](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files), some [specific use-cases]() of *fDOG* and a [FAQ](https://github.com/BIONF/fDOG/wiki/FAQ) section.
+Besides, we provide also a quick explanation of [how fDOG works](https://github.com/BIONF/fDOG/wiki/How-fdog-works), a detailed information of the [input and output files](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files), some [specific use-cases]() of *fDOG* and a [FAQ](https://github.com/BIONF/fDOG/wiki/FAQ) section.
 
 If this wiki cannot help you with your issue, please contact us! We are very happy to hear from your ;)
