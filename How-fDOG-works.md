@@ -1,4 +1,4 @@
-### For a detailed and well-described of _fDOG_ algorithm, please refer to fDOG paper (in preparation). Here is just a quick-&-dirty explanation how _fDOG_ works.
+### For a detailed and well-described of _fDOG_ algorithm, please refer to fDOG paper (in preparation)
 
 ![fDOG workflow](https://user-images.githubusercontent.com/19269760/214265170-8b4f6d77-5b13-4ff2-8674-ce4d641c66d1.png)
 
