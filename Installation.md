@@ -36,7 +36,7 @@ fdog.setup -o /output/path/for/fdog/data
 
 [Pre-calculated data set](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files#data-structure) of *fdog* will be saved in `/output/path/for/fdog/data`. The path to this directory will be stored within installed *fdog* package and is required for many _fdog_ functions.
 
-After the setup run successfully, you can start using *fdog*. **Please make sure to check if you need to run [setupFAS](https://github.com/BIONF/FAS/wiki/Setup) first.**
+After the setup run successfully, you can start using *fdog*. **Please make sure to check if you need to run [fas.setup](https://github.com/BIONF/FAS/wiki/Setup) first.**
 
 You will get a warning if any of the dependencies are not ready to use, please solve those issues and rerun `fdog.setup`.
 
