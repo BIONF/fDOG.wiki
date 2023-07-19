@@ -31,7 +31,7 @@ After installing *fdog*, you need to setup *fdog* to get its dependencies and pr
 
 You can setup fDOG by running this command
 ```
-fdog.setup -o /output/path/for/fdog/data
+fdog.setup -d /output/path/for/fdog/data
 ```
 
 [Pre-calculated data set](https://github.com/BIONF/fDOG/wiki/Input-and-Output-Files#data-structure) of *fdog* will be saved in `/output/path/for/fdog/data`. The path to this directory will be stored within installed *fdog* package and is required for many _fdog_ functions.
