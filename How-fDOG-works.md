@@ -1,4 +1,4 @@
-### For a detailed and well-described of _fDOG_ algorithm, please refer to fDOG paper (in preparation)
+### For a detailed and well-described of _fDOG_ algorithm, please refer to [fDOG paper](https://www.biorxiv.org/content/10.1101/2024.10.16.618745v2).
 
 ![fDOG workflow](https://user-images.githubusercontent.com/19269760/214265170-8b4f6d77-5b13-4ff2-8674-ce4d641c66d1.png)
 
