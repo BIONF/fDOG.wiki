@@ -63,9 +63,9 @@ If the abbr. taxon name is not given, it will be automatically suggested from th
 
 The script will check if the combination `abbr_tax_name@tax_id@version` already exists in **/output/directory/searchTaxa_dir**, it will give an error message and it need to be solved before continuing.
 
-# More
+_**NOTE:**_ The protein feature annotation step is the most time-consuming part of the entire process. `fdog.addTaxa` performs annotation for each input species sequentially, using _n_ CPUs per run, where _n_ is set by the `--cpus` parameter. If your system resources allow, you can run `fdog.addTaxa` without annotation first (by setting the flag `--noAnno`), and then annotate multiple taxa in parallel. This can significantly speed up the overall process.
 
-These functions requires *makeblastdb* for creating Blast DB for input gene sets. Please install **ncbi-blast+** if it is missing.
+# More
 
 For more info about the 2 python functions, please read their help menu:
 ```
