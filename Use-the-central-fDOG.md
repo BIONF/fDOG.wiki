@@ -28,7 +28,7 @@ Otherwise, *fDOG* will use the default directories, which are defined by the `pa
 
 For example:
 ```
-/path/to/central/fDOG/fdog.run --seqFile /path/to/mySeq.fa --jobName test --refspec HUMAN@9606@3 --corepath ./coreTaxa_dir/ --searchpath ./searchTaxa_dir/ --annopath ./annotation_dir/ --outpath ./
+/path/to/central/fDOG/fdog.run --seqFile /path/to/mySeq.fa --jobName test --refspec HUMAN@9606@qfo24_02 --corepath ./coreTaxa_dir/ --searchpath ./searchTaxa_dir/ --annopath ./annotation_dir/ --outpath ./
 ```
 where **coreTaxa_dir**, **searchTaxa_dir**, **annotation_dir** are found in the current directory `./`. The core ortholog called *test* will be saved in the current directory under `core_orthologs/test/` folder. The final *fDOG* output will be saved within current directory.
 
@@ -44,7 +44,7 @@ annopath: '/home/vinh/fdog/data/annotation_dir'
 Then, call `fdog.run` (or `fdogs.run`) with the option `--pathFile`:
 
 ``` 
-fdog.run --seqFile /path/to/mySeq.fa --jobName test --refspec HUMAN@9606@3 --pathFile /path/to/path_config.yml
+fdog.run --seqFile /path/to/mySeq.fa --jobName test --refspec HUMAN@9606@qfo24_02 --pathFile /path/to/path_config.yml
 ```
 
 To learn about all available options of fDOG, please use this command:
