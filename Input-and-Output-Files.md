@@ -12,7 +12,7 @@ Beside the given input file, for each taxon that is included in your study *fDOG
 * **coreTaxa_dir**: Contains sub-directories for BLAST databases made with `makeblastdb` out of your proteomes. It is not necessary that all taxa within the **genome_dir** have to have a BLAST database. Only taxa that should be included in the core ortholog group compilation must be present in this folder.
 * **annotation_dir**: Contains feature annotation files for all taxa present in **searchTaxa_dir** and **coreTaxa_dir**. These annotation files are not a must. However, to utilize all the features of *fDOG* including the FAS scores calculations, we recommend that you should have these data available.
 
-*fDOG* comes together with a pre-calculated data for 78 QFO species (data set 2019). If you want to work with other taxa, you can add them into *fDOG* following [this instruction](https://github.com/BIONF/fDOG/wiki/Add-new-taxa-to-fDOG).
+*fDOG* comes together with a pre-calculated data for 81 QFO reference species ([data set 2024_02](https://ftp.ebi.ac.uk/pub/databases/reference_proteomes/QfO/QfO_release_2024_02.tar.gz)). If you want to work with other taxa, you can add them into *fDOG* following [this instruction](https://github.com/BIONF/fDOG/wiki/Add-new-taxa-to-fDOG).
 
 _**NOTE**: you can rename **searchTaxa_dir**, **coreTaxa_dir** and **annotation_dir** to anything as well as place them anywhere you want._
 
@@ -35,7 +35,7 @@ dataPath: /home/yourname/fdog_data
 Input (or *seed* sequence) for *fDOG* is a single FASTA file. For example:
 
 ```
->HUMAN@9606@3|P83876
+>HUMAN@9606@qfo24_02|P83876
 MSYMLPHLHNGWQVDQAILSEEDRVVVIRFGHDWDPTCMKMDEVLYSIAEKVKNFAVIYL
 VDITEVPDFNKMYELYDPCTVMFFFRNKHIMIDLGTGNNNKINWAMEDKQEMVDIIETVY
 RGARKGRGLVVSPKDYSTKYRY
