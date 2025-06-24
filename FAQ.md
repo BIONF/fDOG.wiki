@@ -23,7 +23,7 @@ Therefore, if you want to use *fDOG* for seaching orthologs in non-ncbi species,
 ## Troubleshooting
 
 ### Problems with Perl 
-*(This is only the solution for Conda and only for fDOG < v0.1.0)*
+*__(This is only the solution for Conda and only for fDOG < v0.1.0)__*
 
 The Perl dependencies are installed to `/home` directory
 ```
