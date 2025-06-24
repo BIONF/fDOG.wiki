@@ -4,7 +4,7 @@
 * [Update fdog](#update-fdog)
 * [Uninstall fdog](#uninstall-fdog)
 
-*fDOG* is distributed as a python package called *fdog*. It is compatible with [Python ≥ v3.9](https://www.python.org/downloads/).
+*fDOG* is distributed as a python package called *fdog*. It is compatible with [Python ≥ v3.13](https://www.python.org/downloads/).
 
 ## Install the fdog package
 You can install *fdog* using `pip`:
