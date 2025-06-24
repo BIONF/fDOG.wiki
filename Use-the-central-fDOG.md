@@ -1,4 +1,4 @@
-![](https://media.giphy.com/media/EIiJp9cQ3GeEU/giphy.gif)
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjJwNTk1cjQ2NHdqd2Qza3pqYTNxMHo0dDd2YXU5NnpyeDFsOWNzdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ydv4nOdHvz7r9LOrUR/giphy.gif)
 
 *(for internal use only!)*
 
