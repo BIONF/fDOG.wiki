@@ -37,7 +37,7 @@ fDOG-Assembly can directly use core-ortholog groups calculated by fDOG. Otherwis
 
 ## Species data
 
-fDOG-Assembly uses the same data structure as fDOG. The genomic data of the reference species has to be located in the folder annotation_dir, searchTaxta_dir and coreTaxa_dir. The data can be prepared with the script `fdog.addTaxon or for multiple species with `fDOG.addTaxa`. Additionally, a folder is required containing the genome assemblies that should be traced for orthologs. The helper script `fdog.addAssembly` can be used for easy data preparation. As an example, if we have the reference species Human (HUMAN@9606@2209) and want to search in a mouse assembly (MOUSE@10090@2209), the required data structure is the following:
+fDOG-Assembly uses the same data structure as fDOG. The genomic data of the reference species has to be located in the folder annotation_dir, searchTaxa_dir and coreTaxa_dir. The data can be prepared with the script `fdog.addTaxon or for multiple species with `fDOG.addTaxa`. Additionally, a folder is required containing the genome assemblies that should be traced for orthologs. The helper script `fdog.addAssembly` can be used for easy data preparation. As an example, if we have the reference species Human (HUMAN@9606@2209) and want to search in a mouse assembly (MOUSE@10090@2209), the required data structure is the following:
 
 ```
 ├── annotation_dir/
