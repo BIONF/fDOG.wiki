@@ -10,6 +10,7 @@ The easier installation with anaconda is in preparation. Until then, fDOG-Assmeb
 #Create a new condo env
 conda create --name fdog-assembly
 conda activate fdog-assembly
+conda install python # python version should be >= 3.12
 
 # clone repo from github in a folder you made with mkdir
 git clone https://github.com/BIONF/fDOG.git
@@ -21,7 +22,7 @@ cd fDOG
 git checkout --track origin/fdog_goes_assembly
 
 #install fDOG
-python setup.py develop
+pip install -e .
 
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
