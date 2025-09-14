@@ -24,12 +24,16 @@ git checkout --track origin/fdog_goes_assembly
 #install fDOG
 pip install -e .
 
+#please move outside the fDOG and fDOG-Assembly folders you downloaded from github and create a new directory you want to store fDOG data and FAS tools
+
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
 
 #setup FAS
-fas.setup -t </annotation_tools>
+fas.setup -t <directory_for_annotation_tools>
 ```
+
+For more information about [FAS](/home/hannah/Dev/fDOG-test/fDOG-data/FAS/annotation_tools/fas.profile) and fDOG setup, please refer to the corresponding wikis on GitHub. 
 
 # Data preparation
 
@@ -139,4 +143,20 @@ Optional arguments:
   --isoforms            All Isoforms of a gene passing the ortholog verification will be included in the output
   --gff                 GFF files will be included in output
   --cpus CPUS           The number of CPUs fDOG-Assembly is allowed to use. The maximal number of species in which orthologs will be searched in parallel.
+```
+
+## Errors
+
+### augustus: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory
+
+libboost can not be found or is not the correct versions. Please install it again via anaconda:
+
+```
+conda install -c conda-forge boost=1.85
+```
+
+Check afterwrads that all libraries are found with:
+
+```
+ldd $(which augustus)
 ```
