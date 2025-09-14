@@ -35,6 +35,14 @@ fas.setup -t <directory_for_annotation_tools>
 
 For more information about [FAS](/home/hannah/Dev/fDOG-test/fDOG-data/FAS/annotation_tools/fas.profile) and fDOG setup, please refer to the corresponding wikis on GitHub. 
 
+Please, first test if fDOG is working correctly by using:
+
+```fdog.run --seqFile infile.fa --jobName test --refspec HUMAN@9606@qfo24_02```
+
+Afterwards, you can use the fDOG output to test fDOG-Assembly.
+
+```fdog.assembly --gene test --refSpec HUMAN@9606@qfo24_02 --dataPath <path/to/fDOG/data> --gene test --refSpec HUMAN@9606@qfo24_02 --augustus --augustusRefSpec human --force --coregroupPath <path/to/fDOG/test/output/core_orthologs> 
+
 # Data preparation
 
 ## Core-ortholog group
