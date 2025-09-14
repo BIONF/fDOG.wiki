@@ -41,7 +41,7 @@ Please, first test if fDOG is working correctly by using:
 
 Afterwards, you can use the fDOG output to test fDOG-Assembly.
 
-```fdog.assembly --gene test --refSpec HUMAN@9606@qfo24_02 --dataPath <path/to/fDOG/data> --gene test --augustus --augustusRefSpec human --force --coregroupPath <path/to/fDOG/test/output/core_orthologs> --assemblyPath <path/to/fDOG-Assembly/installation/fdog/data/assembly_dir/```
+```fdog.assembly --gene test --refSpec HUMAN@9606@qfo24_02 --dataPath <path/to/fDOG/data> --gene test --augustus --augustusRefSpec human --coregroupPath <path/to/fDOG/test/output/core_orthologs> --assemblyPath <path/to/fDOG-Assembly/installation/fdog/data/assembly_dir/```
 
 # Data preparation
 
