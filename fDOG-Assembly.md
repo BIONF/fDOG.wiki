@@ -4,7 +4,7 @@
 
 # Installation
 
-The easier installation with anaconda is in preparation. Until then, fDOG-Assmebly can be downloaded from its separate branch and installed as a Python package.
+The easier installation with Anaconda is in preparation. Until then, fDOG-Assembly can be downloaded from its separate branch and installed as a Python package.
 
 ```
 #Create a new condo env
@@ -24,7 +24,7 @@ git checkout --track origin/fdog_goes_assembly
 #install fDOG
 pip install -e .
 
-#please move outside the fDOG and fDOG-Assembly folders you downloaded from github and create a new directory you want to store fDOG data and FAS tools
+# Please move outside the fDOG and fDOG-Assembly folders you downloaded from github and create a new directory where you want to store fDOG data and FAS tools
 
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
@@ -96,7 +96,7 @@ Augustus:
 ```
 fdog.assembly --gene <gene name> --refSpec <reference species> --augustus --augustusRefSpec <Augustus reference Species> 
 ```
-
+If fDOG-Assembly does not automatically find your fDOG data, give the path to your data with --dataPath. Please use the folder names as described above. You can move your assembly_dir to the same folder and it will be automatically recognised. By default, fDOG-Assembly traces all assemblies located in assembly_dir. If you want to search in only a subset, use the parameter --searchTaxa and give the search spaces as a list, separated by a space. 
 
 # Parameters
 
