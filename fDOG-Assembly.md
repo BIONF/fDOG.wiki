@@ -1,13 +1,17 @@
-# UNDER CONSTRUCTION
-
-![Alt Text](https://media.giphy.com/media/hvN3SkNMRSB7mZa8JL/giphy.gif)
+# Table of Contents
+* [Installation](#Installation)
+* [Data preparation](#Data-preparation)
+* [Annotation tool](#Annotation-tool)
+* [How to run fDOG-Assembly](#How-to-run-fDOG-Assembly)
+* [Parameters](#Parameters)
+* [Errors](#Errors)
 
 # Installation
 
 The easier installation with Anaconda is in preparation. Until then, fDOG-Assembly can be downloaded from its separate branch and installed as a Python package.
 
 ```
-#Create a new condo env
+# Create a new condo env
 conda create --name fdog-assembly
 conda activate fdog-assembly
 conda install python # python version should be >= 3.12
@@ -15,13 +19,13 @@ conda install python # python version should be >= 3.12
 # clone repo from github in a folder you made with mkdir
 git clone https://github.com/BIONF/fDOG.git
 
-#navigate in fDOG folder
+# navigate in fDOG folder
 cd fDOG
 
-#checkout branch
+# checkout branch
 git checkout --track origin/fdog_goes_assembly
 
-#install fDOG
+# install fDOG
 pip install -e .
 
 # Please move outside the fDOG and fDOG-Assembly folders you downloaded from github and create a new directory where you want to store fDOG data and FAS tools
