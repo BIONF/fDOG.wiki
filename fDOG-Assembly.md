@@ -12,23 +12,20 @@ The easier installation with Anaconda is in preparation. Until then, fDOG-Assemb
 
 ```
 # Create a new condo env
-conda create --name fdog-assembly
+conda create --name fdog-assembly python # python version should be >= 3.12
 conda activate fdog-assembly
-conda install python # python version should be >= 3.12
 
-# clone repo from github in a folder you made with mkdir
+# clone repo from GitHub in a folder you made with mkdir
 git clone https://github.com/BIONF/fDOG.git
 
 # navigate in fDOG folder
 cd fDOG
 
 # checkout branch
-git checkout --track origin/fdog_goes_assembly
+git checkout fdog_goes_assembly
 
 # install fDOG
-pip install -e .
-
-# Please move outside the fDOG and fDOG-Assembly folders you downloaded from github and create a new directory where you want to store fDOG data and FAS tools
+pip install .
 
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
@@ -161,13 +158,13 @@ Optional arguments:
 
 ### augustus: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory
 
-libboost can not be found or is not the correct versions. Please install it again via anaconda:
+libboost can not be found or is not the correct version. Please install it again via Anaconda:
 
 ```
 conda install -c conda-forge boost=1.85
 ```
 
-Check afterwrads that all libraries are found with:
+Check afterwards that all libraries are found with:
 
 ```
 ldd $(which augustus)
