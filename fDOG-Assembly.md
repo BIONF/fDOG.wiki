@@ -47,7 +47,7 @@ Afterwards, you can use the fDOG output to test fDOG-Assembly.
 # Data preparation
 
 ## Core-ortholog group
-fDOG-Assembly can directly use core-ortholog groups calculated by fDOG. Otherwise, already existing core-ortholog groups can be downloaded from databases like OMA. The module fdog.addCoreGroup can be used to calculate the required data structure. While specific headers are required, we recommend calculating core-ortholog groups with fDOG.  Each fDOG-Assembly run requires one reference species. The reference species has to be part of the core-ortholog group, and a protein set of the reference species must be available in he fDOG data structure, described in the next paragraph or more in detail in the fDOG section. 
+fDOG-Assembly can directly use core-ortholog groups calculated by fDOG. Otherwise, already existing core-ortholog groups can be downloaded from databases like OMA. The module `fdog.addCoreGroup` can be used to calculate the required data structure. While specific headers are required, we recommend calculating core-ortholog groups with fDOG. Each fDOG-Assembly run requires one reference species. The reference species has to be part of the core-ortholog group, and a protein set of the reference species must be available in the fDOG data structure, described in the next paragraph or more in detail in the fDOG section. 
 
 ## Species data
 
