@@ -51,7 +51,7 @@ fDOG-Assembly can directly use core-ortholog groups calculated by fDOG. Otherwis
 
 ## Species data
 
-fDOG-Assembly uses the same data structure as fDOG. The genomic data of the reference species have to be located in the folder annotation_dir, searchTaxa_dir and coreTaxa_dir. The data can be prepared with the script `fdog.addTaxon or for multiple species with `fDOG.addTaxa`. Additionally, a folder is required containing the genome assemblies that should be traced for orthologs. The helper script `fdog.addAssembly` can be used for easy data preparation. As an example, if we have the reference species Human (HUMAN@9606@2209) and want to search in a mouse assembly (MOUSE@10090@2209), the required data structure is the following:
+fDOG-Assembly uses the same data structure as fDOG. The genomic data of the reference species have to be located in the folder **annotation_dir**, **searchTaxa_dir** and **coreTaxa_dir**. The data can be prepared with the script `fdog.addTaxon` or for multiple species with `fDOG.addTaxa`. Additionally, a folder is required containing the genome assemblies that should be traced for orthologs. The helper script `fdog.addAssembly` can be used for easy data preparation. As an example, if we have the reference species Human (HUMAN@9606@2209) and want to search in a mouse assembly (MOUSE@10090@2209), the required data structure is the following:
 
 ```
 ├── annotation_dir/
@@ -78,11 +78,11 @@ fDOG-Assembly uses the same data structure as fDOG. The genomic data of the refe
         └── HUMAN@9606@2209.fa
 ```
 
-The path to the prepared data should be parsed to fDOG-Assembly by using the parameter --dataPath
+The path to the prepared data should be parsed to fDOG-Assembly by using the parameter `--dataPath`.
 
 # Annotation tool
 
-The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. MetaEuk offers precalculated databases that can be downloaded, or own databases can be computed. Please have a look at the [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) for more information. As a second option, the user can use Augustus for gene predictions with the parameter `--augustus`. A precomputed Augustus species model has to be selected and given with '--augustusRefSpec'. Available Augustus gene models are listed on the [Augustus Github page](https://github.com/arendsee/augustus) 
+The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. MetaEuk offers precalculated databases that can be downloaded, or own databases can be computed. Please have a look at the [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) for more information. As a second option, the user can use Augustus for gene predictions with the parameter `--augustus`. A precomputed Augustus species model has to be selected and given with '--augustusRefSpec'. Available Augustus gene models are listed on the [Augustus Github page](https://github.com/arendsee/augustus).
 
 # How to run fDOG-Assembly
 
@@ -97,7 +97,7 @@ Augustus:
 ```
 fdog.assembly --gene <gene name> --refSpec <reference species> --augustus --augustusRefSpec <Augustus reference Species> 
 ```
-If fDOG-Assembly does not automatically find your fDOG data, give the path to your data with --dataPath. Please use the folder names as described above. You can move your assembly_dir to the same folder and it will be automatically recognised. By default, fDOG-Assembly traces all assemblies located in assembly_dir. If you want to search in only a subset, use the parameter --searchTaxa and give the search spaces as a list, separated by a space. 
+If fDOG-Assembly does not automatically find your fDOG data, give the path to your data with `--dataPath`. Please use the folder names as described above. You can move your assembly_dir to the same folder and it will be automatically recognised. By default, fDOG-Assembly traces all assemblies located in assembly_dir. If you want to search in only a subset, use the parameter `--searchTaxa` and give the search species as a list, separated by a space. 
 
 # Parameters
 
