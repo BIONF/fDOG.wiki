@@ -34,7 +34,7 @@ fdog.setup -d <directory_for_fDOG_data>
 fas.setup -t <directory_for_annotation_tools>
 ```
 
-For more information about [FAS](/home/hannah/Dev/fDOG-test/fDOG-data/FAS/annotation_tools/fas.profile) and fDOG setup, please refer to the corresponding wikis on GitHub. 
+For more information about [FAS](https://github.com/BIONF/FAS/wiki/Setup) and [fDOG](https://github.com/BIONF/fDOG/wiki/Installation#setup-fdog) setup, please refer to the corresponding wikis on GitHub. 
 
 Please, first test if fDOG is working correctly by using:
 
