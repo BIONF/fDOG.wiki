@@ -1,32 +1,27 @@
 # Table of Contents
-* [Installation](#Installation)
+* [Installation and Setup](#Installation-and-setup)
+* [Test run](#Test-run)
 * [Data preparation](#Data-preparation)
 * [Annotation tool](#Annotation-tool)
 * [How to run fDOG-Assembly](#How-to-run-fDOG-Assembly)
 * [Parameters](#Parameters)
 * [Errors](#Errors)
 
-# Installation
+# Installation and Setup
 
-The easier installation with Anaconda is in preparation. Until then, fDOG-Assembly can be downloaded from its separate branch and installed as a Python package.
+**_We strongly recommend installing the program in a fresh conda environment to ensure compatibility._**
+
+fDOG-Assembly is part of [fdog python package](https://pypi.org/project/fdog/) and can be installed via `pip`.
 
 ```
-# Create a new condo env
-conda create --name fdog-assembly python # python version should be >= 3.12
-conda activate fdog-assembly
+python3 -m pip install fdog
+```
 
-# clone repo from GitHub in a folder you made with mkdir
-git clone https://github.com/BIONF/fDOG.git
+For more detailed installation instructions, please check [this wiki page](https://github.com/BIONF/fDOG/wiki/Installation#install-the-fdog-package).
 
-# navigate in fDOG folder
-cd fDOG
+After installation, you need to run the setup both *fDOG* and *FAS* (*FAS is optional, but recommended to take full advantages of all features)
 
-# checkout branch
-git checkout fdog_goes_assembly
-
-# install fDOG
-pip install .
-
+```
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
 
@@ -34,17 +29,21 @@ fdog.setup -d <directory_for_fDOG_data>
 fas.setup -t <directory_for_annotation_tools>
 ```
 
-For more information about [FAS](https://github.com/BIONF/FAS/wiki/Setup) and [fDOG](https://github.com/BIONF/fDOG/wiki/Installation#setup-fdog) setup, please refer to the corresponding wikis on GitHub. 
+For more information about setting up [FAS](https://github.com/BIONF/FAS/wiki/Setup) and [fDOG](https://github.com/BIONF/fDOG/wiki/Installation#setup-fdog), please refer to their respective wikis. 
 
-Please, first test if fDOG is working correctly by using:
+# Test run
+
+We strongly recommend testing fDOG and fDOG-Assembly before running them on your own data.
+
+First, test whether fDOG is working correctly:
 
 ```fdog.run --seqFile infile.fa --jobName test --refspec HUMAN@9606@qfo24_02```
 
-Afterwards, you can use the fDOG output to test fDOG-Assembly.
+Next, use the fDOG output to test fDOG-Assembly:
 
 ```fdog.assembly --gene test --refSpec HUMAN@9606@qfo24_02 --augustus --augustusRefSpec human --coregroupPath core_orthologs/ --out test_assembly```
 
-The output of fDOG-Assembly can be found in the **test_assembly** folder.
+The results of fDOG-Assembly will be stored in the **test_assembly** folder.
 
 # Data preparation
 
