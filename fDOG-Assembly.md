@@ -19,7 +19,7 @@ python3 -m pip install fdog
 
 For more detailed installation instructions, please check [this wiki page](https://github.com/BIONF/fDOG/wiki/Installation#install-the-fdog-package).
 
-After installation, you need to run the setup both *fDOG* and *FAS* (*FAS is optional, but recommended to take full advantages of all features)
+After installation, you need to run the setup both *fDOG* and *FAS* **_(FAS is optional, but recommended to take full advantages of all features)_**.
 
 ```
 #setup fDOG
