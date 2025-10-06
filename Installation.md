@@ -7,6 +7,9 @@
 *fDOG* is distributed as a python package called *fdog*. It is compatible with [Python ≥ v3.13](https://www.python.org/downloads/).
 
 ## Install the fdog package
+
+**_We strongly recommend installing the program in a fresh conda environment to ensure compatibility._**
+
 You can install *fdog* using `pip`:
 ```
 python3 -m pip install fdog
