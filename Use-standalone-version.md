@@ -1,5 +1,7 @@
 # Use fDOG with one seed sequence
 
+**_NOTE: If FAS has not been set up, add the `--fasOff` option to the command_**
+
 _fDOG_ will run smoothly with the provided sample input file `infile.fa` if everything is set correctly.
 
 ```
@@ -18,6 +20,8 @@ The output consist of these text files (*note: `test` is your defined -seqName p
 4) `test_forward.domains` and `test_reverse.domains`: a protein domain annotation file for all the sequences present in the orthologous group. The `_forward` or `_reverse` suffix indicates the direction of the feature architecture comparison, in which `_forward` means that the query gene is used as *seed* and it orthologs as *target* for the comparison, while `_reverse` is vice versa.
 
 # Use fDOG with multiple seed sequences
+
+**_NOTE: If FAS has not been set up, add the `--fasOff` option to the command_**
 
 To run _fDOG_ with multiple seed sequences, one can use `fdogs.run` function:
 ```
