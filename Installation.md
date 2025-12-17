@@ -8,23 +8,53 @@
 
 ## Install the fdog package
 
-**_We strongly recommend installing the program in a fresh conda environment to ensure compatibility._**
+**_RECOMMENDATION:_** Install fDOG in a fresh conda environment to ensure compatibility and avoid conflicts with other packages.
 
-You can install *fdog* using `pip`:
+### Using a Conda Environment
+
+1. Follow [this instruction](https://mamba.readthedocs.io/en/latest/) to install Mamba or Micromamba (faster package manager for conda)
+
+2. Create a new environment
+
+```
+mamba create -n fdog python -y
+```
+
+3. Activate the environment
+
+```
+mamba activate fdog
+```
+
+4. Install *fdog* using `pip`:
+
 ```
 python3 -m pip install fdog
 ```
 
-or, in case you do not have admin rights, and don't use package systems like Anaconda to manage environments you need to use the `--user` option:
+### Without conda
+
+1. Install *fdog* globally (requires admin rights)
+
+```
+python3 -m pip install fdog
+```
+
+2. Install *fdog* for a single user (no admin rights needed)
+
 ```
 python3 -m pip install --user fdog
 ```
 
-and then add the following line to the end of your **~/.bashrc** or **~/.bash_profile** file, restart the current terminal to apply the change (or type `source ~/.bashrc`):
+3. Add local bin to PATH (if using `--user`)
+
+Append this line to the end of your **~/.bashrc** or **~/.bash_profile** file
 
 ```
 export PATH=$HOME/.local/bin:$PATH
 ```
+
+Then, reload the current terminal to apply the change (or run `source ~/.bashrc`)
 
 ## Setup fdog
 
