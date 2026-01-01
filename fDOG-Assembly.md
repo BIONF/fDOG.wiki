@@ -83,7 +83,7 @@ The path to the prepared data should be parsed to fDOG-Assembly by using the par
 
 # Annotation tool
 
-The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. MetaEuk offers precalculated databases that can be downloaded, or own databases can be computed. Please have a look at the [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) for more information. As a second option, the user can use Augustus for gene predictions with the parameter `--augustus`. A precomputed Augustus species model has to be selected and given with '--augustusRefSpec'. Available Augustus gene models are listed on the [Augustus Github page](https://github.com/arendsee/augustus).
+The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. MetaEuk offers precalculated databases that can be downloaded with the command `mmseqs databases < database name>`, or own databases can be computed. Please have a look at the general [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) or directly at the [download instructions](https://github.com/soedinglab/MMseqs2/wiki#downloading-databases)  for more information. As a second option, the user can use Augustus for gene predictions with the parameter `--augustus`. A precomputed Augustus species model has to be selected and given with '--augustusRefSpec'. Available Augustus gene models are listed on the [Augustus Github page](https://github.com/arendsee/augustus).
 
 # How to run fDOG-Assembly
 
