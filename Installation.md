@@ -12,7 +12,7 @@
 
 ### Using a Conda Environment
 
-1. Follow [this instruction](https://mamba.readthedocs.io/en/latest/) to install Mamba or Micromamba (faster package manager for conda)
+1. Follow [this instruction](https://mamba.readthedocs.io/en/latest/) to install Mamba or Micromamba. We recommend using Mamba / Micromamba instead of Conda for better performance, faster dependency resolution and more reliable environment management.
 
 2. Create a new environment
 
