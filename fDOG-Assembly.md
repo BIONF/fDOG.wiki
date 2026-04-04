@@ -82,18 +82,17 @@ fDOG-Assembly uses the same data structure as fDOG. The genomic data of the refe
 The path to the prepared data should be parsed to fDOG-Assembly by using the parameter `--dataPath`.
 
 # Annotation tool
+The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. 
+1. ****Metaeuk****  
+MetaEuk offers via a call of mmseqs the automatic download of precalculated databases, or the generation of custom databases from a collection of sequences.  
+****Option 1:**** For downloading, e.g., the precalculated Swissprot database use the following command:
 
-The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. MetaEuk offers precalculated databases that can be easily downloaded, or own databases can be computed. Please have a look at the general [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) or directly at the [download instructions](https://github.com/soedinglab/MMseqs2/wiki#downloading-databases)  for more information. 
-For example to download the Swissprot database use the following command:
-```
-mmseqs databases UniProtKB/Swiss-Prot outpath/swissprot tmp 
+            mmseqs databases UniProtKB/Swiss-Prot outpath/swissprot tmp 
+    ****Option 2:**** For creating your own database from a fasta file issue the command:
 
-```
-Additionally, you can create your own database from a fasta file
-```
-mmseqs createdb <your_fasta.fasta> <outputDB>
-```
-
+            mmseqs createdb <your_fasta.fasta> <outputDB>
+    Please have a look at the general [MetaEuk Github Page](https://github.com/soedinglab/metaeuk) or directly at the [download instructions](https://github.com/soedinglab/MMseqs2/wiki#downloading-databases) for further information. 
+1. ****Augustus****  
 As a second option, the user can use Augustus for gene predictions with the parameter `--augustus`. A precomputed Augustus species model has to be selected and given with '--augustusRefSpec'. Available Augustus gene models are listed on the [Augustus Github page](https://github.com/arendsee/augustus).
 
 # How to run fDOG-Assembly
