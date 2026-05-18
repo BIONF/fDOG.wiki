@@ -16,6 +16,16 @@ The same as the standalone version, you still need a **searchTaxa_dir(\*)** fold
 
 We prepare also the ready-to-use data for *some* taxa. Please make use of them before wasting time for creating them again.
 
+### NCBI taxonomy database for ETE4
+
+fDOG use ETE4 library to work with NCBI taxonomy IDs. ETE4 searches for the taxonomy database in user's home directory. Therefore, you need to create or update this DB for ETE4 before using fDOG by running these 3 python commands 
+
+```
+from ete4 import NCBITaxa
+ncbi = NCBITaxa()
+ncbi.update_taxonomy_database()
+```
+
 # Usage
 The usage of the central version of *fDOG* is not much different than the standalone version, you just **need** to specify these options to your own directories:
 
