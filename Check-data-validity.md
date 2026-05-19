@@ -5,7 +5,8 @@ fdog.checkData [-h] [-s SEARCHTAXA_DIR] [-c CORETAXA_DIR] [-a ANNOTATION_DIR] [-
 ```
 
 This script will check for:
-* valid folder name (must not contain PIPE, space or some other special characters)
+* valid BIONF format for taxon names (`<abbr_name>@<taxon_id>@<version>`, e.g. "HOMSA@9606@2026")
+* valid folder name (must not contain PIPE, space or some other special characters except "@")
 * valid fasta file (no long fasta header, no space/tab allowed, no special characters or numbers in the sequences, each sequence must be written in single line)
 * compatibility between BLAST DBs and current version of BLAST tool
 * missing annotations (all taxa present in *genome_dir* and *blast_dir* must have annotations in *weight_dir*)
