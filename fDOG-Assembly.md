@@ -21,6 +21,16 @@ For more detailed installation instructions, please check [this wiki page](https
 
 After installation, you need to run the setup both *fDOG* and *FAS* **_(FAS is optional, but recommended to take full advantages of all features)_**.
 
+**IMPORTANT: if you are not using conda-like environment, please make sure that these dependencies are installed before running `fdog.setup`**
+- ncbi-blast+
+- hmmer
+- clustalw
+- mafft
+- muscle >= 5.1
+- augustus >= 3.5.0
+- metaeuk
+- miniprot
+
 ```
 #setup fDOG
 fdog.setup -d <directory_for_fDOG_data>
