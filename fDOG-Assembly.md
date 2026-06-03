@@ -2,7 +2,7 @@
 * [Installation and Setup](#Installation-and-setup)
 * [Test run](#Test-run)
 * [Data preparation](#Data-preparation)
-* [Annotation tool](#Annotation-tool)
+* [Genome annotation tool](#Genome-annotation-tool)
 * [How to run fDOG-Assembly](#How-to-run-fDOG-Assembly)
 * [Parameters](#Parameters)
 * [Errors](#Errors)
@@ -81,8 +81,8 @@ fDOG-Assembly uses the same data structure as fDOG. The genomic data of the refe
 
 The path to the prepared data should be parsed to fDOG-Assembly by using the parameter `--dataPath`.
 
-# Annotation tool
-The user can choose between two annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. 
+# Genome annotation tool
+The user can choose between two genome annotation methods. By default, fDOG-Assembly uses MetaEuk for gene prediction. 
 1. ****Metaeuk****  
 MetaEuk offers via a call of mmseqs the automatic download of precalculated databases, or the generation of custom databases from a collection of sequences.  
 ****Option 1:**** For downloading, e.g., the precalculated Swissprot database use the following command:
