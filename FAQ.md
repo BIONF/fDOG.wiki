@@ -4,6 +4,7 @@
 * [Troubleshooting](#Troubleshooting)
   * [Problem with Perl](#problems-with-perl)
   * [Problem with Python](#problems-with-python)
+  * [Problem with Augustus](#problems-with-augustus)
 * [More](#more)
 
 ## How to debug the installation?
@@ -80,6 +81,52 @@ zsh: command not found: fdog.setup
 
 This could probably be because you have different versions of Python and Pip on the computer, mostly happens on MacOS.
 The solution for this is either using [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html), or try to use [pyenv](https://github.com/pyenv/pyenv) to manage Python on your system. You can follow this [short instruction](https://gist.github.com/trvinh/b3bb93a801cb207a2a5d202dfb458407) to install and use pyenv.
+
+### Problems with Augustus
+
+If you are not using a Conda-based environment, Augustus may not be installed correctly, and some of its scripts or executables may not be available in your PATH.
+
+For example, you may encounter an error such as:
+
+```
+Building a block profile ...
+Building block profiles failed. Using prepareAlign to convert alignment
+      ...finished 
+  0%|          | 0/1 [00:00<?, ?it/s]/bin/sh: 1: getAnnoFasta.pl: not found
+```
+
+This error indicates that the Augustus helper script `getAnnoFasta.pl` cannot be found. In such cases, you can try installing Augustus manually from source:
+
+```
+sudo apt-get update
+sudo apt-get install -y \
+  build-essential \
+  zlib1g-dev \
+  libgsl-dev \
+  libboost-all-dev \
+  liblpsolve55-dev \
+  libmysql++-dev \
+  libmysqlclient-dev \
+  libbamtools-dev \
+  libhts-dev
+git clone --depth 1 https://github.com/Gaius-Augustus/Augustus.git
+make -C Augustus clean
+make -C Augustus \
+  MYSQL=0 \
+  SQLITE=0 \
+  COMPGENEPRED=1
+sudo make -C Augustus install
+export PATH="$PWD/Augustus/bin:$PWD/Augustus/scripts:$PATH"
+```
+
+To verify that the installation was successful, run:
+
+```
+which augustus
+which getAnnoFasta.pl
+```
+
+Both commands should return valid paths to the Augustus executable and script.
 
 ## More
 
